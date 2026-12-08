@@ -13,7 +13,7 @@
 
 ## `$ whoami`
 
-I'm **Pedro Gil**, a full-stack developer and CTO from Portugal. Technology has been part of my life since I was 15; today I turn ideas into useful digital products — mostly web platforms, SaaS products and tools for youth organisations and European projects.
+I'm **Pedro Gil**, a full-stack developer and CTO from Portugal. Technology has been part of my life since I was 15; today I turn ideas into useful digital products, mostly web platforms, SaaS products and tools for youth organisations and European projects.
 
 - **Role:** CTO, founder and digital product builder.
 - **Focus:** product, web architecture, automation and simple user experiences.
@@ -30,7 +30,7 @@ I'm **Pedro Gil**, a full-stack developer and CTO from Portugal. Technology has 
     <td width="50%" valign="top">
       <h3><a href="https://criarjuventude.com/">CriarJuventude</a></h3>
       <p><strong>Founder and CTO</strong></p>
-      <p>A free platform that guides young people through creating a youth association in Portugal — from idea to RNAJ registration, with a step-by-step assistant and generated document templates.</p>
+      <p>A free platform that guides young people through creating a youth association in Portugal, from idea to RNAJ registration, with a step-by-step assistant and generated document templates.</p>
       <p><code>civic-tech</code> <code>documents</code> <code>Portugal</code></p>
     </td>
     <td width="50%" valign="top">
@@ -64,7 +64,7 @@ I'm **Pedro Gil**, a full-stack developer and CTO from Portugal. Technology has 
 
 ## What shapes my work
 
-1. **Product before stack.** Technology is a means, not an end — I choose tools to solve concrete problems.
+1. **Product before stack.** Technology is a means, not an end. I choose tools to solve concrete problems.
 2. **Less noise, more utility.** I like direct interfaces, clear systems and features people actually use.
 3. **Launch, measure, improve.** I would rather iterate with real feedback than chase a perfect version that never ships.
 
@@ -81,12 +81,6 @@ I'm **Pedro Gil**, a full-stack developer and CTO from Portugal. Technology has 
 | **Product & design** | Figma, Canva, prototyping, UX writing |
 
 ---
-
-## Right now
-
-- Launching and evolving **myPIF**.
-- Building **Núcleo** as a personal productivity hub.
-- Open to freelance projects, collaborations and professional opportunities.
 
 <details>
   <summary><strong>GitHub statistics</strong></summary>
