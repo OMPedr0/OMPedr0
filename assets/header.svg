@@ -1,0 +1,53 @@
+<svg width="1200" height="320" viewBox="0 0 1200 320" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Pedro Gil — Full-stack developer and CTO</title>
+  <desc id="desc">A paper-and-ink profile banner for Pedro Gil, with a blue hand-drawn accent and a short list of current projects.</desc>
+  <defs>
+    <linearGradient id="ink-blue" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#355dff"/>
+      <stop offset="100%" stop-color="#123ec6"/>
+    </linearGradient>
+    <style>
+      .eyebrow { font: 700 14px/1.2 ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; letter-spacing: 3px; fill: #1a4be0; text-transform: uppercase; }
+      .title { font: 700 64px/1.02 Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; letter-spacing: -3px; fill: #101319; }
+      .subtitle { font: 500 23px/1.3 Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: #363d4a; }
+      .copy { font: 400 20px/1.45 Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: #101319; }
+      .meta { font: 500 15px/1.4 ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; fill: #59616f; }
+      .label { font: 700 13px/1.3 ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; letter-spacing: 2px; fill: #1a4be0; text-transform: uppercase; }
+      .project { font: 650 23px/1.25 Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: #101319; }
+      .note { font: 400 16px/1.4 Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: #59616f; }
+      .number { font: 700 15px/1.4 ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; fill: #1a4be0; }
+    </style>
+  </defs>
+
+  <rect width="1200" height="320" rx="30" fill="#f7f3eb"/>
+  <circle cx="1105" cy="18" r="210" fill="#e9dfcf" opacity="0.48"/>
+  <circle cx="82" cy="332" r="178" fill="#e9dfcf" opacity="0.42"/>
+  <path d="M0 30C210 6 410 18 596 42C787 67 987 64 1200 20" stroke="#d8cfbf" stroke-width="1.4" opacity="0.65"/>
+
+  <text x="76" y="68" class="eyebrow">Portugal / remote</text>
+  <text x="76" y="137" class="title">Pedro Gil</text>
+  <text x="76" y="177" class="subtitle">Full-stack developer &amp; CTO</text>
+  <path d="M76 198C145 188 210 204 283 194C337 187 392 194 445 190" stroke="url(#ink-blue)" stroke-width="5" stroke-linecap="round"/>
+  <text x="76" y="235" class="copy">I turn ideas into useful digital products —</text>
+  <text x="76" y="263" class="copy">from first sketch to launch.</text>
+  <text x="76" y="298" class="meta">ompedro.com · geral@ompedro.com</text>
+
+  <path d="M716 57C707 111 724 174 711 267" stroke="#1a4be0" stroke-width="2.2" stroke-linecap="round" opacity="0.55"/>
+
+  <text x="764" y="77" class="label">Currently building</text>
+
+  <text x="764" y="121" class="number">01</text>
+  <text x="808" y="121" class="project">myPIF</text>
+  <text x="1008" y="121" class="note">AI SaaS</text>
+  <path d="M808 137C879 130 951 140 1025 134C1068 131 1100 134 1128 132" stroke="#c9beab" stroke-width="1.5" stroke-linecap="round"/>
+
+  <text x="764" y="179" class="number">02</text>
+  <text x="808" y="179" class="project">Núcleo</text>
+  <text x="1008" y="179" class="note">private app</text>
+  <path d="M808 195C879 188 951 198 1025 192C1068 189 1100 192 1128 190" stroke="#c9beab" stroke-width="1.5" stroke-linecap="round"/>
+
+  <text x="764" y="244" class="number">03</text>
+  <text x="808" y="244" class="project">CriarJuventude</text>
+  <text x="1008" y="244" class="note">civic-tech</text>
+  <path d="M808 260C879 253 951 263 1025 257C1068 254 1100 257 1128 255" stroke="#c9beab" stroke-width="1.5" stroke-linecap="round"/>
+</svg>
